@@ -1,0 +1,32 @@
+{
+  "name": "@lahfir/text-shimmer",
+  "version": "0.1.0",
+  "description": "Bun-powered CLI for generating animated shimmer text frames.",
+  "type": "module",
+  "module": "dist/index.js",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "text-shimmer": "dist/cli.js"
+  },
+  "scripts": {
+    "dev": "bun src/cli.ts",
+    "build": "bun build --target bun --sourcemap --outdir dist src/index.ts src/cli.ts",
+    "test": "bun test",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "cli",
+    "bun",
+    "ansi",
+    "shimmer",
+    "terminal",
+    "text-effects"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "bun-types": "^1.2.22",
+    "typescript": "^5.9.2"
+  }
+}
